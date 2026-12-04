@@ -20,16 +20,16 @@
         }
     },
     "devDependencies": {
-        "@biomejs/biome": "2.5.15",
-        "@rspack/cli": "2.2.9",
-        "@rspack/core": "2.2.9",
-        "@rspack/dev-server": "2.2.1",
-        "@tailwindcss/postcss": "^4.3.3",
-        "postcss": "8.5.30",
-        "postcss-loader": "8.2.1",
+        "@biomejs/biome": "2.6.9",
+        "@rspack/cli": "2.3.4",
+        "@rspack/core": "2.3.4",
+        "@rspack/dev-server": "2.2.2",
+        "@tailwindcss/postcss": "^4.3.5",
+        "postcss": "8.5.34",
+        "postcss-loader": "8.2.2",
         "react": "npm:@preact/compat@18.3.2",
         "react-dom": "npm:@preact/compat@18.3.2",
-        "tailwindcss": "^4.3.3",
+        "tailwindcss": "^4.3.5",
         "typescript": "7.0.2"
     }
 }

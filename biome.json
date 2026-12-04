@@ -38,25 +38,6 @@
             }
         }
     },
-    "javascript": {
-        "formatter": {
-            "quoteStyle": "double",
-            "semicolons": "always",
-            "arrowParentheses": "always",
-            "trailingCommas": "none"
-        },
-        "globals": ["navigator", "window", "document"]
-    },
-    "css": {
-        "parser": {
-            "cssModules": true,
-            "tailwindDirectives": true
-        }
-    },
-    "json": {
-        "formatter": { "enabled": false },
-        "linter": { "enabled": false }
-    },
     "assist": {
         "enabled": true,
         "actions": {
@@ -86,5 +67,32 @@
                 }
             }
         }
+    },
+    "markdown": {
+        "formatter": { "enabled": false },
+        "linter": { "enabled":false }
+    },
+    "yaml": {
+        "formatter": { "enabled": false },
+        "linter": { "enabled":false }
+    },
+    "javascript": {
+        "formatter": {
+            "quoteStyle": "double",
+            "semicolons": "always",
+            "arrowParentheses": "always",
+            "trailingCommas": "none"
+        },
+        "globals": ["navigator", "window", "document"]
+    },
+    "css": {
+        "parser": {
+            "cssModules": true,
+            "tailwindDirectives": true
+        }
+    },
+    "json": {
+        "formatter": { "enabled": false },
+        "linter": { "enabled": false }
     }
 }
